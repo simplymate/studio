@@ -1,15 +1,23 @@
 {
-  "version": "0.1.0-beta.91",
-  "notes": "https://github.com/simplymate/studio/releases/tag/desktop-v0.1.0-beta.91",
-  "pub_date": "2026-12-20T02:57:20Z",
+  "version": "0.1.0-beta.93",
+  "notes": "https://github.com/simplymate/studio/releases/tag/desktop-v0.1.0-beta.93",
+  "pub_date": "2026-12-20T19:49:41Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVSQU1tZUpoaEtieFlOemdEY01qZVhCOXNjVHdZczJMVGRWbkhEZXZ2L2szTGJTK1YrVHNEN3V5R0wxbFA2bzREOTVGRXB2VHBsQ1FwT2RBbkNyKzNjK3NmV09hUU54d0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM1NDIzCWZpbGU6U2ltcGx5bWF0ZS1TdHVkaW9fMC4xLjAtYmV0YS45MV91bml2ZXJzYWwuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuOTEKOFZySlJLOC9CQVdSeHBWNEJuN0tEK0ViaHM5d2h6Q3pQMUhEVE52SFZiWXN6VmZLa2lKcVgxb0hISnl3WnFRejQ4T2FtU0lYREhqQ0R1VVVVRURHRFE9PQo=",
-      "url": "https://github.com/simplymate/studio/releases/download/desktop-v0.1.0-beta.91/Simplymate-Studio_0.1.0-beta.91_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVSQU1tZUpoaEtieFptdDY2SkNKRFBtT3JlbndLdVQ1MmlnTXNPbmZKWlFjd3pVdTZyZlBEZXk5dk12K3NEK055Yk9ubnRYYVh0elZMOW9ZQWZGakRxNC9MUWdKZEhYK1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2MTQwCWZpbGU6U2ltcGx5bWF0ZS1TdHVkaW9fMC4xLjAtYmV0YS45M191bml2ZXJzYWwuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuOTMKVDNOSG4yQjhGV0habFducWFZVDVudCtIcWlxOWEzQlVGN0tQeldWRXAvYWs2RVVrR1RsVmhNa2N1VWdabE12L2EzWUR5eEtuS3lVRHhwcjJsaW1oQUE9PQo=",
+      "url": "https://github.com/simplymate/studio/releases/download/desktop-v0.1.0-beta.93/Simplymate-Studio_0.1.0-beta.93_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVSQU1tZUpoaEtieFlOemdEY01qZVhCOXNjVHdZczJMVGRWbkhEZXZ2L2szTGJTK1YrVHNEN3V5R0wxbFA2bzREOTVGRXB2VHBsQ1FwT2RBbkNyKzNjK3NmV09hUU54d0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM1NDIzCWZpbGU6U2ltcGx5bWF0ZS1TdHVkaW9fMC4xLjAtYmV0YS45MV91bml2ZXJzYWwuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuOTEKOFZySlJLOC9CQVdSeHBWNEJuN0tEK0ViaHM5d2h6Q3pQMUhEVE52SFZiWXN6VmZLa2lKcVgxb0hISnl3WnFRejQ4T2FtU0lYREhqQ0R1VVVVRURHRFE9PQo=",
-      "url": "https://github.com/simplymate/studio/releases/download/desktop-v0.1.0-beta.91/Simplymate-Studio_0.1.0-beta.91_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVSQU1tZUpoaEtieFptdDY2SkNKRFBtT3JlbndLdVQ1MmlnTXNPbmZKWlFjd3pVdTZyZlBEZXk5dk12K3NEK055Yk9ubnRYYVh0elZMOW9ZQWZGakRxNC9MUWdKZEhYK1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2MTQwCWZpbGU6U2ltcGx5bWF0ZS1TdHVkaW9fMC4xLjAtYmV0YS45M191bml2ZXJzYWwuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuOTMKVDNOSG4yQjhGV0habFducWFZVDVudCtIcWlxOWEzQlVGN0tQeldWRXAvYWs2RVVrR1RsVmhNa2N1VWdabE12L2EzWUR5eEtuS3lVRHhwcjJsaW1oQUE9PQo=",
+      "url": "https://github.com/simplymate/studio/releases/download/desktop-v0.1.0-beta.93/Simplymate-Studio_0.1.0-beta.93_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVSQU1tZUpoaEtieFU2VXBvcDFtVks0UVQwUm5CYm52K05xcVY4WTgvak16ZXphUlhhY0FRNDU5MXlBSHZnMWM2VWJxaDYxT1M0dkR3eTF6cURTN01lTHdqdlRjelg1TEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2MTQwCWZpbGU6U2ltcGx5bWF0ZS1TdHVkaW9fMC4xLjAtYmV0YS45M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS45MwpiaWZqZzcyenI4cmovT09rSHd2SUxZcDE0cVRBUTNqVEdma2pRMTlLNjdtWkhnc0Z5NTFvOGZnOURGU3hCRk9hZVZNWlpZTUEwY3hEeEVGV3FNMGxDQT09Cg==",
+      "url": "https://github.com/simplymate/studio/releases/download/desktop-v0.1.0-beta.93/Simplymate-Studio_0.1.0-beta.93_x64-setup.exe"
+    },
+    "windows-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVSQU1tZUpoaEtieFhPT0NSUHhBTnpjK29YbDcrbTFQL3lRL0ZSNU1BS3RkRXJOOXZXTlRnY1pVaWJXY3dycVdKeUpTSVJNMzRYMFJ4OU8rTlFoaHdPRVpQMjdsRUllK1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2MTQwCWZpbGU6U2ltcGx5bWF0ZS1TdHVkaW9fMC4xLjAtYmV0YS45M19hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMC1iZXRhLjkzCm9UUjBvN3RKVFBFdTNjU3NjQVZEbk1pc1lib3dRQjIrYWw2dzFwSG1xTWlOZUw1UzhKNnpiRGVFUU1QL2xaUUJoSStNMmJabHV5RWhNQ0JvaGdQMkJRPT0K",
+      "url": "https://github.com/simplymate/studio/releases/download/desktop-v0.1.0-beta.93/Simplymate-Studio_0.1.0-beta.93_arm64-setup.exe"
     }
   },
   "simplymate": {
